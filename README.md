@@ -6,8 +6,9 @@ A real-time cricket match centre built using React, TypeScript, FastAPI, MongoDB
 ## Live Project
 
 - **Frontend:** https://krikbuzz-live-ochre-chi.vercel.app/
-- **Backend API:** https://krikbuzz-live-api-7973.onrender.com
-- **API Health:** https://krikbuzz-live-api-7973.onrender.com/api/health
+- **GitHub Repository:** https://github.com/Bussavyshnavi/KrikbuzzLive
+- **Backend API:** https://krikbuzz-live-api-7973.onrender.com/docs?utm_source=chatgpt.com
+
 
 ## Features
 
